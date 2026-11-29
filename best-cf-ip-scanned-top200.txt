@@ -1,4 +1,4 @@
-# mirrored from LancelotRar/best-cf-ips at 2026-11-29 22:29
+# mirrored from LancelotRar/best-cf-ips at 2026-11-30 06:14
 # 200 best cf ips scanned at 2026-11-29 21:40
 172.64.155.90:443#SG 🇸🇬
 104.18.36.71:443#SG 🇸🇬
