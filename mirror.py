@@ -2,11 +2,13 @@
 # -*- coding: utf-8 -*-
 """mirror.py — 镜像 LancelotRar/best-cf-ips 的优选 IP 产物。
 
-机制：拉取上游 6 个文件，原样写入本地同名文件（内容保真），
+机制：拉取上游 5 个分档文件，原样写入本地同名文件（内容保真），
       仅在文件首行加一条来源注释。
 
+注意：上游已于 2026-10-29 取消「采集聚合优选 IP List」
+      （best-cf-ip-collected.txt），本镜像同步移除，不再拉取该文件。
+
 产物（内容与上游一致，除首行来源标记）：
-  best-cf-ip-collected.txt
   best-cf-ip-scanned-top{20,50,100,200,400}.txt
 
 用法：
@@ -22,7 +24,6 @@ from datetime import datetime, timezone, timedelta
 UPSTREAM = "https://raw.githubusercontent.com/LancelotRar/best-cf-ips/main"
 
 FILES = [
-    "best-cf-ip-collected.txt",
     "best-cf-ip-scanned-top20.txt",
     "best-cf-ip-scanned-top50.txt",
     "best-cf-ip-scanned-top100.txt",
@@ -30,7 +31,7 @@ FILES = [
     "best-cf-ip-scanned-top400.txt",
 ]
 
-HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; bestcf-mirror/1.0)"}
+HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; bestcf-mirror/1.1)"}
 TIMEOUT = 30
 CST = timezone(timedelta(hours=8))
 RETRIES = 5
